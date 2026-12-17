@@ -9,14 +9,14 @@ RECIPE = """Iced Matcha Latte
 12 g honey or syrup
 180 g cold milk
 100 g ice
-1. Whisk matcha and 75 C water in a W motion 20 seconds, until glossy
-with fine foam and no clumps.
+1. Whisk matcha and 75 C water in a W motion 20 seconds until glossy
+and foamy, no clumps.
 2. Stir in sweetener while warm.
 3. Fill glass with ice, add milk, then pour matcha slowly over a spoon
 so it layers green on white.
-4. Stir once, gently, before drinking.
-Tip: boiling water makes matcha bitter and dull; 75 C keeps it sweet
-and vivid. Ratio: 1 g matcha : 45 g milk.
+4. Stir once; serve at once, while layers show.
+Tip: boiling water makes matcha bitter; 75 C keeps it sweet and
+vivid. Ratio: 1 g matcha : 45 g milk.
 """
 
 
